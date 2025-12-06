@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Support – Vocara</title>
+<style>
+:root {
+  --bg: #f5f7fb;
+  --card-bg: #ffffff;
+  --accent: #26a69a;
+  --text-main: #1f2933;
+  --text-muted: #6b7280;
+  --border-soft: #e5e7eb;
+  --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.08);
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+  --font-main: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+  background: radial-gradient(circle at top, #e0f2fe 0, #f5f7fb 42%, #eef2ff 100%);
+  color: var(--text-main);
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+.main-shell {
+  max-width: 920px;
+  margin: 36px auto 56px;
+  padding: 32px 28px 40px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.98), rgba(248,250,252,0.98));
+  border-radius: 32px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(148,163,184,0.18);
+}
+@media (max-width: 720px) {
+  .main-shell { margin: 16px; padding: 24px 18px 28px; }
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: transparent;
+}
+.logo img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
+.title-block h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+}
+.title-block p {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.badge {
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(148,163,184,0.35);
+  background: rgba(255,255,255,0.85);
+  color: #4b5563;
+}
+.badge.primary {
+  border-color: rgba(45,212,191,0.7);
+  background: linear-gradient(135deg, #22c1c3, #a0e9ff);
+  color: #022c22;
+  font-weight: 600;
+}
+.lang-switch {
+  margin-left: auto;
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(226,232,240,0.7);
+}
+.lang-switch a {
+  font-size: 0.78rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #4b5563;
+}
+.lang-switch a.active {
+  background: #ffffff;
+  box-shadow: 0 6px 16px rgba(148,163,184,0.4);
+  color: #111827;
+  font-weight: 600;
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.8);
+  border: 1px solid rgba(226,232,240,0.9);
+  flex-wrap: wrap;
+}
+.nav-links {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.nav-links a {
+  font-size: 0.85rem;
+  padding: 7px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #4b5563;
+  background: rgba(241,245,249,0.8);
+  border: 1px solid rgba(203,213,225,0.5);
+  transition: all 0.2s ease;
+}
+.nav-links a:hover {
+  background: rgba(226,232,240,1);
+  border-color: rgba(148,163,184,0.7);
+  color: #1e293b;
+}
+.nav-links a.active {
+  background: linear-gradient(135deg, #2dd4bf, #3b82f6);
+  border-color: rgba(45,212,191,0.7);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(45,212,191,0.3);
+}
+@media (max-width: 640px) {
+  .nav-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nav-links {
+    justify-content: center;
+  }
+  .lang-switch {
+    margin-left: 0;
+    align-self: center;
+  }
+}
+h2 {
+  font-size: 1.1rem;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+p, li {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--text-main);
+}
+.section {
+  padding: 14px 16px 10px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.9);
+  border: 1px solid rgba(226,232,240,0.9);
+  margin-bottom: 14px;
+}
+.section.highlight {
+  border-color: rgba(45,212,191,0.7);
+  background: linear-gradient(135deg, rgba(240,253,250,0.96), rgba(224,242,254,0.96));
+}
+ul {
+  margin: 4px 0 6px 20px;
+  padding: 0;
+}
+.footer {
+  margin-top: 22px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(148,163,184,0.6);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.footer a { color: #2563eb; text-decoration: none; }
+.footer a:hover { text-decoration: underline; }
+a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: #1f8a7d;
+  text-decoration-style: solid;
+}
+.nav-links a, .lang-switch a {
+  text-decoration: none;
+}
+.screenshot-strip {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.screenshot-strip img {
+  border-radius: 18px;
+  border: 1px solid rgba(148,163,184,0.32);
+  box-shadow: 0 10px 26px rgba(15,23,42,0.25);
+  width: 180px;
+  max-width: 45%;
+}
+@media (max-width: 640px) {
+  .screenshot-strip img {
+    width: 48%;
+  }
+}
+</style>
+</head>
+<body>
+<div class="main-shell">
+  <div class="header">
+    <div class="logo"><img src="assets/LogoVocaraApp.png" alt="Vocara logo" /></div>
+    <div class="title-block">
+      <h1>Support – Vocara</h1>
+      <p>Need help with the Vocara app? You're in the right place.</p>
+    </div>
+  </div>
+
+  <div class="nav-bar">
+    <div class="nav-links">
+      <a href="privacy_en.html">🔒 Privacy</a>
+      <a href="support_en.html" class="active">💬 Support</a>
+    </div>
+    <div class="lang-switch">
+      <a href="support_fr.html">FR</a>
+      <a href="support_en.html" class="active">EN</a>
+      <a href="support_nl.html">NL</a>
+    </div>
+  </div>
+
+  <div class="section highlight">
+    <h2>Contact</h2>
+    <p>For any technical issue, question or suggestion, please contact the developer:</p>
+    <p><strong>Email:</strong> <a href="#" onclick="window.location.href='mailto:'+atob('YnJ1bm8uZGVsZXNjYWlsbGVAZ21haWwuY29t'); return false;"><span id="email-support-en"></span></a></p>
+    <script>document.getElementById('email-support-en').textContent=atob('YnJ1bm8uZGVsZXNjYWlsbGVAZ21haWwuY29t');</script>
+  </div>
+
+  <div class="section">
+    <h2>FAQ</h2>
+    <h3>The app doesn’t connect to the Internet. Is that normal?</h3>
+    <p>Yes. Vocara is designed to work fully offline. All your data stays on your device.</p>
+
+    <h3>Where is my data stored?</h3>
+    <p>All lessons, courses, user profiles and statistics are stored locally on your iPhone or iPad.</p>
+
+    <h3>How do I share a lesson?</h3>
+    <p>From the lesson list, use the <em>Share</em> option to send one or more lessons to another student or device.</p>
+
+    <h3>How do I add a user?</h3>
+    <p>Go to the <strong>Profile</strong> tab and tap <strong>Add user</strong> to create a new profile on the device.</p>
+
+    <h3>How do I delete my data?</h3>
+    <p>You can delete lessons, courses, users, or uninstall the app to remove all data from your device.</p>
+  </div>
+
+  <div class="section">
+    <h2>Screenshots</h2>
+    <p>Discover the main features of Vocara:</p>
+    <div class="screenshot-strip">
+      <img src="assets/screenshot-profile.png" alt="Vocara user profile" />
+      <img src="assets/screenshot-lessons-list.png" alt="Lessons list" />
+      <img src="assets/screenshot-scan.png" alt="Scan a document" />
+      <img src="assets/screenshot-export-profile.png" alt="Export profile" />
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>© 2025 Bruno de l'Escaille · Vocara</span>
+    <span><a href="index.html">Back to index</a></span>
+  </div>
+</div>
+</body>
+</html>

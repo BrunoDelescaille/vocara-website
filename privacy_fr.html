@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<title>Politique de confidentialité – Vocara</title>
+<style>
+:root {
+  --bg: #f5f7fb;
+  --card-bg: #ffffff;
+  --accent: #26a69a;
+  --text-main: #1f2933;
+  --text-muted: #6b7280;
+  --border-soft: #e5e7eb;
+  --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.08);
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+  --font-main: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+  background: radial-gradient(circle at top, #e0f2fe 0, #f5f7fb 42%, #eef2ff 100%);
+  color: var(--text-main);
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+.main-shell {
+  max-width: 920px;
+  margin: 36px auto 56px;
+  padding: 32px 28px 40px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.98), rgba(248,250,252,0.98));
+  border-radius: 32px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(148,163,184,0.18);
+}
+@media (max-width: 720px) {
+  .main-shell { margin: 16px; padding: 24px 18px 28px; }
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: transparent;
+}
+.logo img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
+.title-block h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+}
+.title-block p {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.badge {
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(148,163,184,0.35);
+  background: rgba(255,255,255,0.85);
+  color: #4b5563;
+}
+.badge.primary {
+  border-color: rgba(45,212,191,0.7);
+  background: linear-gradient(135deg, #22c1c3, #a0e9ff);
+  color: #022c22;
+  font-weight: 600;
+}
+.lang-switch {
+  margin-left: auto;
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(226,232,240,0.7);
+}
+.lang-switch a {
+  font-size: 0.78rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #4b5563;
+}
+.lang-switch a.active {
+  background: #ffffff;
+  box-shadow: 0 6px 16px rgba(148,163,184,0.4);
+  color: #111827;
+  font-weight: 600;
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.8);
+  border: 1px solid rgba(226,232,240,0.9);
+  flex-wrap: wrap;
+}
+.nav-links {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.nav-links a {
+  font-size: 0.85rem;
+  padding: 7px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #4b5563;
+  background: rgba(241,245,249,0.8);
+  border: 1px solid rgba(203,213,225,0.5);
+  transition: all 0.2s ease;
+}
+.nav-links a:hover {
+  background: rgba(226,232,240,1);
+  border-color: rgba(148,163,184,0.7);
+  color: #1e293b;
+}
+.nav-links a.active {
+  background: linear-gradient(135deg, #2dd4bf, #3b82f6);
+  border-color: rgba(45,212,191,0.7);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(45,212,191,0.3);
+}
+@media (max-width: 640px) {
+  .nav-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nav-links {
+    justify-content: center;
+  }
+  .lang-switch {
+    margin-left: 0;
+    align-self: center;
+  }
+}
+h2 {
+  font-size: 1.1rem;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+p, li {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--text-main);
+}
+.section {
+  padding: 14px 16px 10px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.9);
+  border: 1px solid rgba(226,232,240,0.9);
+  margin-bottom: 14px;
+}
+.section.highlight {
+  border-color: rgba(45,212,191,0.7);
+  background: linear-gradient(135deg, rgba(240,253,250,0.96), rgba(224,242,254,0.96));
+}
+ul {
+  margin: 4px 0 6px 20px;
+  padding: 0;
+}
+.footer {
+  margin-top: 22px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(148,163,184,0.6);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.footer a { color: #2563eb; text-decoration: none; }
+.footer a:hover { text-decoration: underline; }
+a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: #1f8a7d;
+  text-decoration-style: solid;
+}
+.nav-links a, .lang-switch a {
+  text-decoration: none;
+}
+.screenshot-strip {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.screenshot-strip img {
+  border-radius: 18px;
+  border: 1px solid rgba(148,163,184,0.32);
+  box-shadow: 0 10px 26px rgba(15,23,42,0.25);
+  width: 180px;
+  max-width: 45%;
+}
+@media (max-width: 640px) {
+  .screenshot-strip img {
+    width: 48%;
+  }
+}
+</style>
+</head>
+<body>
+<div class="main-shell">
+  <div class="header">
+    <div class="logo"><img src="assets/LogoVocaraApp.png" alt="Vocara logo" /></div>
+    <div class="title-block">
+      <h1>Politique de confidentialité – Vocara</h1>
+      <p>© 2025 Bruno de l'Escaille · Application d'apprentissage du vocabulaire 100 % locale.</p>
+    </div>
+  </div>
+
+  <div class="nav-bar">
+    <div class="nav-links">
+      <a href="privacy_fr.html" class="active">🔒 Confidentialité</a>
+      <a href="support_fr.html">💬 Support</a>
+    </div>
+    <div class="lang-switch">
+      <a href="privacy_fr.html" class="active">FR</a>
+      <a href="privacy_en.html">EN</a>
+      <a href="privacy_nl.html">NL</a>
+    </div>
+  </div>
+
+  <div class="badge-row">
+    <span class="badge primary">Aucune donnée collectée</span>
+    <span class="badge">Traitement 100 % local</span>
+    <span class="badge">Sans compte · Sans suivi</span>
+  </div>
+
+  <div class="section">
+    <h2>1. Introduction</h2>
+    <p>Cette politique de confidentialité explique comment l’application <strong>Vocara</strong> traite les données des utilisateurs. Vocara est conçue pour fonctionner <strong>100 % localement</strong>, directement sur l’appareil de l’utilisateur. Aucune donnée personnelle ni aucun contenu scanné n’est envoyé vers un serveur externe.</p>
+  </div>
+
+  <div class="section">
+    <h2>2. Données collectées</h2>
+    <p>Vocara <strong>ne collecte aucune donnée personnelle</strong>, au sens du RGPD ou d’autres réglementations de protection des données.</p>
+    <ul>
+      <li>Aucun compte utilisateur n’est requis.</li>
+      <li>Aucun suivi analytique n’est effectué (pas de tracking, pas de cookies).</li>
+      <li>Les listes de vocabulaire, cours, leçons et statistiques sont <strong>stockées localement sur l’appareil</strong>.</li>
+      <li>Aucune information n’est transmise au développeur ou à un tiers.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>3. Fonctionnement local</h2>
+    <p>Toutes les fonctionnalités de Vocara — création de leçons, scan OCR, progression, export de profil — s’exécutent <strong>exclusivement sur l’appareil</strong>.</p>
+    <p>Vocara ne communique avec aucun serveur externe.</p>
+  </div>
+
+  <div class="section">
+    <h2>4. Permissions utilisées</h2>
+    <h3>Caméra</h3>
+    <p>La caméra est utilisée uniquement pour photographier des documents papier afin de créer des leçons interactives. Les images ne quittent jamais l’appareil.</p>
+    <h3>Stockage local</h3>
+    <p>Le stockage local est utilisé pour enregistrer les leçons, la progression et les paramètres. Aucune donnée n’est envoyée en ligne.</p>
+  </div>
+
+  <div class="section">
+    <h2>5. Partage de données par l’utilisateur</h2>
+    <p>L’utilisateur peut choisir d’exporter ou partager un cours, une ou plusieurs leçons, ou un profil complet (par exemple pour changer d’appareil ou partager avec un autre élève).</p>
+    <p>Ces données sont alors transmises <strong>uniquement à la personne choisie</strong>, via les mécanismes standards d’iOS (AirDrop, Messages, Mail, etc.). Vocara n’accède pas à ces données et ne les stocke pas en ligne.</p>
+  </div>
+
+  <div class="section">
+    <h2>6. Suppression des données</h2>
+    <p>L’utilisateur peut à tout moment :</p>
+    <ul>
+      <li>supprimer une leçon ou un cours ;</li>
+      <li>supprimer un utilisateur local ;</li>
+      <li>supprimer l’application, ce qui efface toutes les données du dispositif.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>7. Contact</h2>
+    <p>Pour toute question relative à la confidentialité ou à cette politique :</p>
+    <p><strong>Bruno de l'Escaille</strong><br/>
+       Email : <a href="#" onclick="window.location.href='mailto:'+atob('YnJ1bm8uZGVsZXNjYWlsbGVAZ21haWwuY29t'); return false;"><span id="email-privacy-fr"></span></a></p>
+    <script>document.getElementById('email-privacy-fr').textContent=atob('YnJ1bm8uZGVsZXNjYWlsbGVAZ21haWwuY29t');</script>
+  </div>
+
+  <div class="footer">
+    <span>© 2025 Bruno de l'Escaille · Vocara</span>
+    <span><a href="index.html">Retour à l’index</a></span>
+  </div>
+</div>
+</body>
+</html>
