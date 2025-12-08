@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Terms of Use – Vocara</title>
+<style>
+:root {
+  --bg: #f5f7fb;
+  --card-bg: #ffffff;
+  --accent: #26a69a;
+  --text-main: #1f2933;
+  --text-muted: #6b7280;
+  --border-soft: #e5e7eb;
+  --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.08);
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+  --font-main: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+  background: radial-gradient(circle at top, #e0f2fe 0, #f5f7fb 42%, #eef2ff 100%);
+  color: var(--text-main);
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+.main-shell {
+  max-width: 920px;
+  margin: 36px auto 56px;
+  padding: 32px 28px 40px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.98), rgba(248,250,252,0.98));
+  border-radius: 32px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(148,163,184,0.18);
+}
+@media (max-width: 720px) {
+  .main-shell { margin: 16px; padding: 24px 18px 28px; }
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: transparent;
+}
+.logo img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
+.title-block h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+}
+.title-block p {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.badge {
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(148,163,184,0.35);
+  background: rgba(255,255,255,0.85);
+  color: #4b5563;
+}
+.badge.primary {
+  border-color: rgba(45,212,191,0.7);
+  background: linear-gradient(135deg, #22c1c3, #a0e9ff);
+  color: #022c22;
+  font-weight: 600;
+}
+.lang-switch {
+  margin-left: auto;
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(226,232,240,0.7);
+}
+.lang-switch a {
+  font-size: 0.78rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #4b5563;
+}
+.lang-switch a.active {
+  background: #ffffff;
+  box-shadow: 0 6px 16px rgba(148,163,184,0.4);
+  color: #111827;
+  font-weight: 600;
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.8);
+  border: 1px solid rgba(226,232,240,0.9);
+  flex-wrap: wrap;
+}
+.nav-links {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.nav-links a {
+  font-size: 0.85rem;
+  padding: 7px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #4b5563;
+  background: rgba(241,245,249,0.8);
+  border: 1px solid rgba(203,213,225,0.5);
+  transition: all 0.2s ease;
+}
+.nav-links a:hover {
+  background: rgba(226,232,240,1);
+  border-color: rgba(148,163,184,0.7);
+  color: #1e293b;
+}
+.nav-links a.active {
+  background: linear-gradient(135deg, #2dd4bf, #3b82f6);
+  border-color: rgba(45,212,191,0.7);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(45,212,191,0.3);
+}
+@media (max-width: 640px) {
+  .nav-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nav-links {
+    justify-content: center;
+  }
+  .lang-switch {
+    margin-left: 0;
+    align-self: center;
+  }
+}
+h2 {
+  font-size: 1.1rem;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+h3 {
+  font-size: 1rem;
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+p, li {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--text-main);
+}
+.section {
+  padding: 14px 16px 10px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.9);
+  border: 1px solid rgba(226,232,240,0.9);
+  margin-bottom: 14px;
+}
+.section.highlight {
+  border-color: rgba(45,212,191,0.7);
+  background: linear-gradient(135deg, rgba(240,253,250,0.96), rgba(224,242,254,0.96));
+}
+ul {
+  margin: 4px 0 6px 20px;
+  padding: 0;
+}
+.footer {
+  margin-top: 22px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(148,163,184,0.6);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.footer a { color: #2563eb; text-decoration: none; }
+.footer a:hover { text-decoration: underline; }
+a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: #1f8a7d;
+  text-decoration-style: solid;
+}
+.nav-links a, .lang-switch a {
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+<div class="main-shell">
+  <div class="header">
+    <div class="logo"><img src="assets/LogoVocaraApp.png" alt="Vocara logo" /></div>
+    <div class="title-block">
+      <h1>Terms of Use – Vocara</h1>
+      <p>© 2025 Bruno de l'Escaille · Vocabulary learning application.</p>
+    </div>
+  </div>
+
+  <div class="nav-bar">
+    <div class="nav-links">
+      <a href="privacy_en.html">🔒 Privacy</a>
+      <a href="terms_en.html" class="active">📄 Terms</a>
+      <a href="support_en.html">💬 Support</a>
+    </div>
+    <div class="lang-switch">
+      <a href="terms_fr.html">FR</a>
+      <a href="terms_en.html" class="active">EN</a>
+      <a href="terms_nl.html">NL</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>1. Acceptance of Terms</h2>
+    <p>By downloading and using the <strong>Vocara</strong> application, you accept these terms of use. If you do not accept these terms, please do not use the application.</p>
+  </div>
+
+  <div class="section">
+    <h2>2. Service Description</h2>
+    <p>Vocara is an iOS vocabulary learning application that works entirely offline. The application allows you to:</p>
+    <ul>
+      <li>Scan documents to extract vocabulary</li>
+      <li>Create and manage vocabulary lessons</li>
+      <li>Organize lessons into courses</li>
+      <li>Manage multiple user profiles on the same device</li>
+      <li>Share lessons between users</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>3. License to Use</h2>
+    <p>Vocara grants you a limited, non-exclusive, non-transferable and revocable license to use the application for personal and non-commercial purposes.</p>
+    <p>You are <strong>not</strong> authorized to:</p>
+    <ul>
+      <li>Copy, modify or distribute the application</li>
+      <li>Reverse engineer, decompile or disassemble the application</li>
+      <li>Use the application for commercial purposes without authorization</li>
+      <li>Remove copyright notices or other proprietary notices</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>4. Intellectual Property</h2>
+    <p>All intellectual property rights relating to Vocara, including source code, designs, logos and content, belong to Bruno de l'Escaille.</p>
+    <p>User-created content (lessons, scanned vocabulary) remains the property of their creators.</p>
+  </div>
+
+  <div class="section">
+    <h2>5. Offline Operation</h2>
+    <p>Vocara operates <strong>100% offline</strong> and does not collect any personal data. All data is stored locally on your device.</p>
+    <p>You are responsible for:</p>
+    <ul>
+      <li>Backing up your data via iCloud or other means</li>
+      <li>Managing storage space on your device</li>
+      <li>The security of your device and data</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>6. Acceptable Use</h2>
+    <p>You agree to use Vocara lawfully and in compliance with all applicable laws. You agree not to:</p>
+    <ul>
+      <li>Scan or store illegal, offensive or copyrighted content without authorization</li>
+      <li>Use the application to harm other persons or entities</li>
+      <li>Attempt to disrupt the operation of the application</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>7. Limitation of Liability</h2>
+    <p>Vocara is provided "as is" without warranty of any kind. To the fullest extent permitted by law:</p>
+    <ul>
+      <li>We do not warrant that the application will be error-free or operate without interruption</li>
+      <li>We are not responsible for data loss or any damage resulting from the use of the application</li>
+      <li>Our liability is limited to the amount paid for the application, if any</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>8. Updates and Modifications</h2>
+    <p>We reserve the right to:</p>
+    <ul>
+      <li>Update or modify the application at any time</li>
+      <li>Modify these terms of use</li>
+      <li>Cease providing the application or certain features</li>
+    </ul>
+    <p>Significant changes will be communicated via App Store release notes.</p>
+  </div>
+
+  <div class="section">
+    <h2>9. Termination</h2>
+    <p>You may stop using Vocara at any time by uninstalling the application. We may terminate your access to the application in case of violation of these terms.</p>
+  </div>
+
+  <div class="section">
+    <h2>10. Governing Law</h2>
+    <p>These terms are governed by Belgian law. Any dispute shall be submitted to the exclusive jurisdiction of the courts of Brussels, Belgium.</p>
+  </div>
+
+  <div class="section">
+    <h2>11. Contact</h2>
+    <p>For any questions regarding these terms of use, please contact us:</p>
+    <p><strong>Email:</strong> <a href="#" onclick="window.location.href='mailto:'+atob('YnJ1bm8uZGVsZXNjYWlsbGUuYXBwc3RvcmVAZ21haWwuY29t'); return false;"><span id="email-terms-en"></span></a></p>
+    <script>document.getElementById('email-terms-en').textContent=atob('YnJ1bm8uZGVsZXNjYWlsbGUuYXBwc3RvcmVAZ21haWwuY29t');</script>
+  </div>
+
+  <div class="footer">
+    <span>© 2025 Bruno de l'Escaille · Vocara</span>
+    <span>Last updated: December 8, 2025</span>
+  </div>
+</div>
+</body>
+</html>
